@@ -1,4 +1,3 @@
-花生技术部 > dns web操作平台 > 333.jpeg花生技术部 > dns web操作平台 > 记录操作1.jpeg
 
 Hasan(哈桑)
 
@@ -10,7 +9,6 @@ author:  xiaofangliu
 
 version:  v1.0
 
-status:  已发布测试环境（）
 
 应用场景：完成针对dns服务的，zone文件管理。zone中解析记录的管理；上线后dns webUI为操作dns zone文件和dns解析记录的唯一入口；dns zone文件和dns解析记录将不再通过命令行登入dns服务器的形式进行操作；
 
@@ -24,7 +22,6 @@ status:  已发布测试环境（）
 
 2）如需要把 dns server 上的文件同步到hasan dns webUI 上，则需要阅读hasan dns_api下的 readme ，按照文档提示 执行tools 下的 格式化脚本即可；
 
-花生技术部 > dns web操作平台 > 3.jpeg
 
 *********************************************************************************
 
@@ -36,7 +33,6 @@ hasan->dns操作
 
 1）文件操作
 
-花生技术部 > dns web操作平台 > 2.jpeg
 
 在hasan->dns操->文件
 
@@ -60,7 +56,6 @@ hasan->dns操作
 
 
 
-花生技术部 > dns web操作平台 > 带.jpeg花生技术部 > dns web操作平台 > 记录操作2del.jpeg
 
 
 
