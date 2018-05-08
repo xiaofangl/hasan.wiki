@@ -37,9 +37,6 @@ GitLab-Runner
 
 
 
-花生技术部 > 发布平台（规划） > image2018-4-20_17-50-20.png花生技术部 > 发布平台（规划） > 248387-20160804091329278-1569292513.png
-
-
 
 搭建步骤：
 
@@ -47,25 +44,23 @@ GitLab-Runner
 
 
 
-1）升级gitlab，支持gitlabci(已实现)；
+1）升级gitlab，支持gitlabci()；
 
 
 
-2）安装gitlab-runner ，执行器是gitlab-ci.yml实际执行者，需安装gitlab-ci.yml定义的相关构建环境，并想gitlab服务器注册；（以实现）
+2）安装gitlab-runner ，执行器是gitlab-ci.yml实际执行者，需安装gitlab-ci.yml定义的相关构建环境，并想gitlab服务器注册；（）
 
 
 
-花生技术部 > 发布平台（规划） > image2018-4-20_18-12-50.png
+花生技术部 > 发布平台（） > image2018-4-20_18-12-50.png
 
-花生技术部 > 发布平台（规划） > image2018-4-20_18-12-19.png
+花生技术部 > 发布平台（） > image2018-4-20_18-12-19.png
 
-3）编写gitlab-ci.yml 及相关shell脚本，gitlab-ci.yml 是监听 触发工作的核心。在gitlab-ci.yml可定义 不通的job, 如 build、deploy_test等；将所需的手动触发的操作，编写为相应的job。（以实现）https://docs.gitlab.com/ee/ci/yaml/
-
-花生技术部 > 发布平台（规划） > image2018-4-20_18-20-37.png花生技术部 > 发布平台（规划） > image2018-4-20_18-23-30.png花生技术部 > 发布平台（规划） > image2018-4-20_18-27-21.png花生技术部 > 发布平台（规划） > image2018-4-20_18-28-28.png花生技术部 > 发布平台（规划） > image2018-4-20_18-29-20.png
+3）编写gitlab-ci.yml 及相关shell脚本，gitlab-ci.yml 是监听 触发工作的核心。在gitlab-ci.yml可定义 不通的job, 如 build、deploy_test等；将所需的手动触发的操作，编写为相应的job。（）https://docs.gitlab.com/ee/ci/yaml/
 
 至此，通过自动监听触发 自动构建 自动发布测试等就全部完成。此系统上线后，运维同事将无需再关注非生产 环境的其他 编译 及发布测试等工作；将全部集成于 gitlab 及相关组件中；
 
-4）Python hasan 生产环境发布 构建好的项目包（前端页面，及后台代码API调研 规划中）
+4）Python hasan 生产环境发布 构建好的项目包（）
 
 功能规划：
 
